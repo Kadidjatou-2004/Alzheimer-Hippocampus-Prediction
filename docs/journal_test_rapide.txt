@@ -1,0 +1,33 @@
+{
+  "train": {
+    "patients": 404,
+    "paires": 1297
+  },
+  "validation": {
+    "patients": 87,
+    "paires": 281
+  },
+  "test": {
+    "patients": 87,
+    "paires": 289
+  }
+}
+MLP: meilleure epoque 10
+GNN: meilleure epoque 10
+Sans_aretes: meilleure epoque 10
+      modele   cote  MAE_mm3  RMSE_mm3     R2
+     Mediane gauche   84.730   113.766 -0.004
+     Mediane  droit   75.896   105.231 -0.008
+       Ridge gauche   78.684   104.823  0.147
+       Ridge  droit   71.498    92.237  0.226
+RandomForest gauche   79.307   104.909  0.146
+RandomForest  droit   72.072    95.463  0.171
+     XGBoost gauche   79.139   103.612  0.167
+     XGBoost  droit   71.067    93.253  0.209
+         MLP gauche   76.934   101.318  0.203
+         MLP  droit   70.593    92.121  0.228
+         GNN gauche   77.966   103.935  0.162
+         GNN  droit   73.065    96.388  0.155
+ Sans_aretes gauche   76.800   101.407  0.202
+ Sans_aretes  droit   71.339    92.742  0.217
+Demonstration : /tmp/adni_quick_qa/DEMO.html

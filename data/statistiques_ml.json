@@ -1,0 +1,10 @@
+{
+  "lignes_freesurfer": 3570,
+  "patients_freesurfer": 761,
+  "visites_qc": 2565,
+  "visites_ambigues_exclues": 40,
+  "visites_retenues": 2525,
+  "patients_paires": 578,
+  "paires_ml": 1867,
+  "regions": 16
+}
